@@ -1,0 +1,209 @@
+{
+  "seq": {
+    "user": 1,
+    "client": 3,
+    "invoice": 4,
+    "payment": 3
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Efua Adjei",
+      "email": "owner@ledgerline.app",
+      "pass": "5cb81e044c6f3289621e3e1ba8199d60:8931f2353aef1ec16b106b3498398677237666827bd8f65b1dfa5d24447ccf66",
+      "business": "Adjei Design Studio",
+      "currency": "USD",
+      "taxRate": 10,
+      "termsDays": 14
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Kumasi Coffee Roasters",
+      "email": "accounts@kumasicoffee.test",
+      "address": "Adum, Kumasi"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "name": "Osei Architects",
+      "email": "billing@osei-arch.test",
+      "address": "East Legon, Accra"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "name": "Greenfield School",
+      "email": "bursar@greenfield.test",
+      "address": "Tema, Greater Accra"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "number": "INV-0001",
+      "userId": 1,
+      "clientId": 1,
+      "token": "tok-paid-0001",
+      "status": "sent",
+      "discountType": "none",
+      "discountValue": 0,
+      "taxRate": 10,
+      "notes": "",
+      "payments": [
+        {
+          "id": 1,
+          "cents": 220000,
+          "method": "Bank transfer",
+          "date": "2026-09-22",
+          "note": "",
+          "by": "owner"
+        }
+      ],
+      "viewed": false,
+      "issueDate": "2026-09-02",
+      "dueDate": "2026-09-16",
+      "items": [
+        {
+          "description": "Logo design",
+          "qty": 1,
+          "unitCents": 120000
+        },
+        {
+          "description": "Brand guidelines",
+          "qty": 1,
+          "unitCents": 80000
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-09-02T09:00:00.000Z",
+          "text": "Invoice created"
+        },
+        {
+          "at": "2026-09-02T09:00:00.000Z",
+          "text": "Invoice sent to accounts@kumasicoffee.test"
+        },
+        {
+          "at": "2026-09-22T09:00:00.000Z",
+          "text": "Payment of $2,200.00 recorded"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "number": "INV-0002",
+      "userId": 1,
+      "clientId": 2,
+      "token": "tok-overdue-0002",
+      "status": "sent",
+      "discountType": "none",
+      "discountValue": 0,
+      "taxRate": 10,
+      "notes": "",
+      "payments": [
+        {
+          "id": 2,
+          "cents": 100000,
+          "method": "Mobile money",
+          "date": "2026-10-02",
+          "note": "Deposit",
+          "by": "owner"
+        }
+      ],
+      "viewed": false,
+      "issueDate": "2026-09-12",
+      "dueDate": "2026-09-26",
+      "items": [
+        {
+          "description": "Website design (hours)",
+          "qty": 40,
+          "unitCents": 7500
+        },
+        {
+          "description": "Hosting setup",
+          "qty": 1,
+          "unitCents": 15000
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-09-12T09:00:00.000Z",
+          "text": "Invoice created"
+        },
+        {
+          "at": "2026-09-12T09:00:00.000Z",
+          "text": "Invoice sent to billing@osei-arch.test"
+        },
+        {
+          "at": "2026-10-02T09:00:00.000Z",
+          "text": "Payment of $1,000.00 recorded"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "number": "INV-0003",
+      "userId": 1,
+      "clientId": 3,
+      "token": "tok-sent-0003",
+      "status": "sent",
+      "discountType": "none",
+      "discountValue": 0,
+      "taxRate": 10,
+      "notes": "",
+      "payments": [],
+      "viewed": false,
+      "issueDate": "2026-10-07",
+      "dueDate": "2026-10-21",
+      "items": [
+        {
+          "description": "Poster series",
+          "qty": 3,
+          "unitCents": 22000
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-10-07T09:00:00.000Z",
+          "text": "Invoice created"
+        },
+        {
+          "at": "2026-10-07T09:00:00.000Z",
+          "text": "Invoice sent to bursar@greenfield.test"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "number": "INV-0004",
+      "userId": 1,
+      "clientId": 1,
+      "token": "tok-draft-0004",
+      "status": "draft",
+      "discountType": "none",
+      "discountValue": 0,
+      "taxRate": 10,
+      "notes": "",
+      "payments": [],
+      "viewed": false,
+      "issueDate": "2026-10-12",
+      "dueDate": "2026-10-26",
+      "items": [
+        {
+          "description": "Packaging concept",
+          "qty": 1,
+          "unitCents": 95000
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-10-12T09:00:00.000Z",
+          "text": "Invoice created"
+        }
+      ]
+    }
+  ]
+}

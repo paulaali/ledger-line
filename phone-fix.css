@@ -1,0 +1,6 @@
+
+/* phone fix: let the page column shrink so the sidebar row cannot push the page wider than the screen */
+@media (max-width: 900px) {
+  body[data-layout="app"] { grid-template-columns: minmax(0, 1fr); }
+  .side, #view { min-width: 0; }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ledgerline-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test:e2e": "e2e run"
+  },
+  "devDependencies": {
+    "e2e": "^0.19.0",
+    "@e2e-dev/web": "^0.14.0",
+    "ai": "^7.0.0",
+    "zod": "^4.1.8",
+    "@ai-sdk/openai": "^4.0.0"
+  }
+}
